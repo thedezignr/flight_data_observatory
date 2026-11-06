@@ -4,6 +4,7 @@ from datetime import datetime
 import argparse
 from dotenv import load_dotenv
 from storage import save_raw_data
+from extractor import extract_raw_data
 
 load_dotenv()
 API_KEY = os.getenv("SERP_API_KEY")
@@ -99,7 +100,8 @@ if __name__ == "__main__":
         )
 
         # Save the results, skipping the run if duplicate data already exists.
-        saved = save_raw_data(results)
+        extracted_results = extract_raw_data(results)
+        saved = save_raw_data(extracted_results)
 
         if saved:
                 print("flight data saved successfully")

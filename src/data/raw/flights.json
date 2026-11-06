@@ -3711,5 +3711,1780 @@
                 }
             ]
         }
+    },
+    {
+        "fetched_at": "2026-11-04T15:26:54.715804",
+        "fingerprint": "dc22d03b0ac99519c7472b6f5fb1d865a6643302729b056265aa964860257ff6",
+        "results": {
+            "search_metadata": {
+                "id": "6aeb40aaaa2554b41f71feb7",
+                "status": "Success",
+                "json_endpoint": "https://serpapi.com/searches/owhOybvg9RE4rB-jR94Ax_mEJ_vNmZE3htkHMyj0Oyo/6aeb40aaaa2554b41f71feb7.json",
+                "markdown_endpoint": "https://serpapi.com/searches/owhOybvg9RE4rB-jR94Ax_mEJ_vNmZE3htkHMyj0Oyo/6aeb40aaaa2554b41f71feb7.md",
+                "created_at": "2026-11-04 14:26:50 UTC",
+                "processed_at": "2026-11-04 14:26:50 UTC",
+                "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI2LTExLTA0agcIARIDTE9TcgcIARIDTEhSQAFIAXABmAEC&tfu=EgIIAQ",
+                "raw_html_file": "https://serpapi.com/searches/owhOybvg9RE4rB-jR94Ax_mEJ_vNmZE3htkHMyj0Oyo/6aeb40aaaa2554b41f71feb7.html",
+                "prettify_html_file": "https://serpapi.com/searches/owhOybvg9RE4rB-jR94Ax_mEJ_vNmZE3htkHMyj0Oyo/6aeb40aaaa2554b41f71feb7.prettify",
+                "total_time_taken": 4.5
+            },
+            "search_parameters": {
+                "engine": "google_flights",
+                "hl": "en",
+                "gl": "us",
+                "type": "2",
+                "departure_id": "LOS",
+                "arrival_id": "LHR",
+                "outbound_date": "2026-11-04",
+                "currency": "USD"
+            },
+            "best_flights": [
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-04 15:30"
+                            },
+                            "arrival_airport": {
+                                "name": "Hamad International Airport",
+                                "id": "DOH",
+                                "time": "2026-11-05 00:20"
+                            },
+                            "duration": 410,
+                            "airplane": "Boeing 787",
+                            "airline": "Qatar Airways",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+                            "travel_class": "Economy",
+                            "flight_number": "QR 1406",
+                            "legroom": "31 in",
+                            "extensions": [
+                                "Average legroom (31 in)",
+                                "Wi-Fi for a fee",
+                                "In-seat power & USB outlets",
+                                "On-demand video",
+                                "Carbon emissions estimate: 394 kg"
+                            ]
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Hamad International Airport",
+                                "id": "DOH",
+                                "time": "2026-11-05 02:00"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-05 06:25"
+                            },
+                            "duration": 445,
+                            "airplane": "Airbus A380",
+                            "airline": "Qatar Airways",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+                            "travel_class": "Economy",
+                            "flight_number": "QR 11",
+                            "ticket_also_sold_by": [
+                                "British Airways"
+                            ],
+                            "legroom": "31 in",
+                            "extensions": [
+                                "Average legroom (31 in)",
+                                "Wi-Fi for a fee",
+                                "In-seat power & USB outlets",
+                                "On-demand video",
+                                "Carbon emissions estimate: 422 kg"
+                            ],
+                            "overnight": true
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 100,
+                            "name": "Hamad International Airport",
+                            "id": "DOH"
+                        }
+                    ],
+                    "total_duration": 955,
+                    "carbon_emissions": {
+                        "this_flight": 817000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 120
+                    },
+                    "price": 507,
+                    "type": "One way",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+                    "booking_token": "WyJDalJJWkdwUFZXeHVXR3gzWmxWQlNVbDJTbmRDUnkwdExTMHRMUzB0TFMxd2FubDFNMEZCUVVGQlIzSnlVVXN3VGw5cGMyOUJFZ3RSVWpFME1EWjhVVkl4TVJvTENNR0xBeEFDR2dOVlUwUTRISERCaXdNPSIsW1siTE9TIiwiMjAyNi0xMS0wNCIsIkRPSCIsbnVsbCwiUVIiLCIxNDA2Il0sWyJET0giLCIyMDI2LTExLTA1IiwiTEhSIixudWxsLCJRUiIsIjExIl1dXQ=="
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-04 22:10"
+                            },
+                            "arrival_airport": {
+                                "name": "Istanbul Airport",
+                                "id": "IST",
+                                "time": "2026-11-05 06:35"
+                            },
+                            "duration": 385,
+                            "airplane": "Airbus A330",
+                            "airline": "Turkish Airlines",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+                            "travel_class": "Economy",
+                            "flight_number": "TK 626",
+                            "legroom": "31 in",
+                            "extensions": [
+                                "Average legroom (31 in)",
+                                "Wi-Fi for a fee",
+                                "In-seat power & USB outlets",
+                                "On-demand video",
+                                "Carbon emissions estimate: 438 kg"
+                            ],
+                            "overnight": true
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Istanbul Airport",
+                                "id": "IST",
+                                "time": "2026-11-05 08:45"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-05 09:50"
+                            },
+                            "duration": 245,
+                            "airplane": "Airbus A350",
+                            "airline": "Turkish Airlines",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+                            "travel_class": "Economy",
+                            "flight_number": "TK 1979",
+                            "legroom": "31 in",
+                            "extensions": [
+                                "Average legroom (31 in)",
+                                "Wi-Fi for a fee",
+                                "In-seat USB outlet",
+                                "On-demand video",
+                                "Carbon emissions estimate: 170 kg"
+                            ],
+                            "often_delayed_by_over_30_min": true
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 130,
+                            "name": "Istanbul Airport",
+                            "id": "IST"
+                        }
+                    ],
+                    "total_duration": 760,
+                    "carbon_emissions": {
+                        "this_flight": 608000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 64
+                    },
+                    "price": 647,
+                    "type": "One way",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+                    "booking_token": "WyJDalJJWkdwUFZXeHVXR3gzWmxWQlNVbDJTbmRDUnkwdExTMHRMUzB0TFMxd2FubDFNMEZCUVVGQlIzSnlVVXN3VGw5cGMyOUJFZ3hVU3pZeU5ueFVTekU1TnprYUN3aTMrUU1RQWhvRFZWTkVPQnh3dC9rRCIsW1siTE9TIiwiMjAyNi0xMS0wNCIsIklTVCIsbnVsbCwiVEsiLCI2MjYiXSxbIklTVCIsIjIwMjYtMTEtMDUiLCJMSFIiLG51bGwsIlRLIiwiMTk3OSJdXV0="
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-04 23:05"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-05 04:50"
+                            },
+                            "duration": 405,
+                            "airplane": "Boeing 787-10",
+                            "airline": "British Airways",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+                            "travel_class": "Economy",
+                            "flight_number": "BA 74",
+                            "legroom": "31 in",
+                            "extensions": [
+                                "Average legroom (31 in)",
+                                "Wi-Fi for a fee",
+                                "In-seat power & USB outlets",
+                                "On-demand video",
+                                "Carbon emissions estimate: 284 kg"
+                            ],
+                            "overnight": true
+                        }
+                    ],
+                    "total_duration": 405,
+                    "carbon_emissions": {
+                        "this_flight": 285000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": -23
+                    },
+                    "price": 1010,
+                    "type": "One way",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+                    "booking_token": "WyJDalJJWkdwUFZXeHVXR3gzWmxWQlNVbDJTbmRDUnkwdExTMHRMUzB0TFMxd2FubDFNMEZCUVVGQlIzSnlVVXN3VGw5cGMyOUJFZ1JDUVRjMEdnc0l1cFFHRUFJYUExVlRSRGdjY0xxVUJnPT0iLFtbIkxPUyIsIjIwMjYtMTEtMDQiLCJMSFIiLG51bGwsIkJBIiwiNzQiXV1d"
+                }
+            ],
+            "other_flights": [
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-04 17:15"
+                            },
+                            "arrival_airport": {
+                                "name": "Jomo Kenyatta International Airport",
+                                "id": "NBO",
+                                "time": "2026-11-05 00:35"
+                            },
+                            "duration": 320,
+                            "airplane": "Boeing 787",
+                            "airline": "Kenya Airways",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+                            "travel_class": "Economy",
+                            "flight_number": "KQ 533",
+                            "legroom": "32 in",
+                            "extensions": [
+                                "Above average legroom (32 in)",
+                                "In-seat power & USB outlets",
+                                "On-demand video",
+                                "Carbon emissions estimate: 256 kg"
+                            ],
+                            "often_delayed_by_over_30_min": true
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Jomo Kenyatta International Airport",
+                                "id": "NBO",
+                                "time": "2026-11-05 09:10"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-05 15:30"
+                            },
+                            "duration": 560,
+                            "airplane": "Boeing 787",
+                            "airline": "Kenya Airways",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+                            "travel_class": "Economy",
+                            "flight_number": "KQ 100",
+                            "legroom": "32 in",
+                            "extensions": [
+                                "Above average legroom (32 in)",
+                                "In-seat power & USB outlets",
+                                "On-demand video",
+                                "Carbon emissions estimate: 421 kg"
+                            ]
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 515,
+                            "name": "Jomo Kenyatta International Airport",
+                            "id": "NBO"
+                        }
+                    ],
+                    "total_duration": 1395,
+                    "carbon_emissions": {
+                        "this_flight": 679000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 83
+                    },
+                    "price": 484,
+                    "type": "One way",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+                    "booking_token": "WyJDalJJWkdwUFZXeHVXR3gzWmxWQlNVbDJTbmRDUnkwdExTMHRMUzB0TFMxd2FubDFNMEZCUVVGQlIzSnlVVXN3VGw5cGMyOUJFZ3RMVVRVek0zeExVVEV3TUJvTENOSDVBaEFDR2dOVlUwUTRISERSK1FJPSIsW1siTE9TIiwiMjAyNi0xMS0wNCIsIk5CTyIsbnVsbCwiS1EiLCI1MzMiXSxbIk5CTyIsIjIwMjYtMTEtMDUiLCJMSFIiLG51bGwsIktRIiwiMTAwIl1dXQ=="
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-04 21:40"
+                            },
+                            "arrival_airport": {
+                                "name": "Bole Addis Ababa International Airport",
+                                "id": "ADD",
+                                "time": "2026-11-05 05:00"
+                            },
+                            "duration": 320,
+                            "airplane": "Boeing 737MAX 8 Passenger",
+                            "airline": "Ethiopian",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+                            "travel_class": "Economy",
+                            "flight_number": "ET 902",
+                            "legroom": "30 in",
+                            "extensions": [
+                                "Average legroom (30 in)",
+                                "In-seat USB outlet",
+                                "Stream media to your device",
+                                "Carbon emissions estimate: 279 kg"
+                            ],
+                            "overnight": true
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Bole Addis Ababa International Airport",
+                                "id": "ADD",
+                                "time": "2026-11-06 01:20"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-06 06:35"
+                            },
+                            "duration": 495,
+                            "airplane": "Airbus A350",
+                            "airline": "Ethiopian",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+                            "travel_class": "Economy",
+                            "flight_number": "ET 700",
+                            "legroom": "31 in",
+                            "extensions": [
+                                "Average legroom (31 in)",
+                                "Wi-Fi for a fee",
+                                "In-seat power & USB outlets",
+                                "On-demand video",
+                                "Carbon emissions estimate: 330 kg"
+                            ],
+                            "overnight": true
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 1220,
+                            "name": "Bole Addis Ababa International Airport",
+                            "id": "ADD"
+                        }
+                    ],
+                    "total_duration": 2035,
+                    "carbon_emissions": {
+                        "this_flight": 610000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 64
+                    },
+                    "price": 636,
+                    "type": "One way",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+                    "booking_token": "WyJDalJJWkdwUFZXeHVXR3gzWmxWQlNVbDJTbmRDUnkwdExTMHRMUzB0TFMxd2FubDFNMEZCUVVGQlIzSnlVVXN3VGw5cGMyOUJFZ3RGVkRrd01ueEZWRGN3TUJvTENNZndBeEFDR2dOVlUwUTRISERIOEFNPSIsW1siTE9TIiwiMjAyNi0xMS0wNCIsIkFERCIsbnVsbCwiRVQiLCI5MDIiXSxbIkFERCIsIjIwMjYtMTEtMDYiLCJMSFIiLG51bGwsIkVUIiwiNzAwIl1dXQ=="
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-04 23:55"
+                            },
+                            "arrival_airport": {
+                                "name": "Frankfurt Airport",
+                                "id": "FRA",
+                                "time": "2026-11-05 06:25"
+                            },
+                            "duration": 390,
+                            "airplane": "Boeing 787",
+                            "airline": "Lufthansa",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+                            "travel_class": "Economy",
+                            "flight_number": "LH 569",
+                            "legroom": "31 in",
+                            "extensions": [
+                                "Average legroom (31 in)",
+                                "Wi-Fi for a fee",
+                                "In-seat USB outlet",
+                                "On-demand video",
+                                "Carbon emissions estimate: 305 kg"
+                            ],
+                            "overnight": true
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Frankfurt Airport",
+                                "id": "FRA",
+                                "time": "2026-11-05 08:05"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-05 08:45"
+                            },
+                            "duration": 100,
+                            "airplane": "Airbus A320neo",
+                            "airline": "Lufthansa",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+                            "travel_class": "Economy",
+                            "flight_number": "LH 900",
+                            "legroom": "29 in",
+                            "extensions": [
+                                "Below average legroom (29 in)",
+                                "In-seat USB outlet",
+                                "Carbon emissions estimate: 67 kg"
+                            ]
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 100,
+                            "name": "Frankfurt Airport",
+                            "id": "FRA"
+                        }
+                    ],
+                    "total_duration": 590,
+                    "carbon_emissions": {
+                        "this_flight": 373000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 1
+                    },
+                    "price": 798,
+                    "type": "One way",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+                    "booking_token": "WyJDalJJWkdwUFZXeHVXR3gzWmxWQlNVbDJTbmRDUnkwdExTMHRMUzB0TFMxd2FubDFNMEZCUVVGQlIzSnlVVXN3VGw5cGMyOUJFZ3RNU0RVMk9YeE1TRGt3TUJvTENPUHVCQkFDR2dOVlUwUTRISERqN2dRPSIsW1siTE9TIiwiMjAyNi0xMS0wNCIsIkZSQSIsbnVsbCwiTEgiLCI1NjkiXSxbIkZSQSIsIjIwMjYtMTEtMDUiLCJMSFIiLG51bGwsIkxIIiwiOTAwIl1dXQ=="
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-04 23:55"
+                            },
+                            "arrival_airport": {
+                                "name": "Frankfurt Airport",
+                                "id": "FRA",
+                                "time": "2026-11-05 06:25"
+                            },
+                            "duration": 390,
+                            "airplane": "Boeing 787",
+                            "airline": "Lufthansa",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+                            "travel_class": "Economy",
+                            "flight_number": "LH 569",
+                            "legroom": "31 in",
+                            "extensions": [
+                                "Average legroom (31 in)",
+                                "Wi-Fi for a fee",
+                                "In-seat USB outlet",
+                                "On-demand video",
+                                "Carbon emissions estimate: 305 kg"
+                            ],
+                            "overnight": true
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Frankfurt Airport",
+                                "id": "FRA",
+                                "time": "2026-11-05 10:05"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-05 10:45"
+                            },
+                            "duration": 100,
+                            "airplane": "Airbus A320neo",
+                            "airline": "Lufthansa City Airlines",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/VL.png",
+                            "travel_class": "Economy",
+                            "flight_number": "VL 904",
+                            "ticket_also_sold_by": [
+                                "Lufthansa"
+                            ],
+                            "legroom": "29 in",
+                            "extensions": [
+                                "Below average legroom (29 in)",
+                                "In-seat USB outlet",
+                                "Carbon emissions estimate: 65 kg"
+                            ]
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 220,
+                            "name": "Frankfurt Airport",
+                            "id": "FRA"
+                        }
+                    ],
+                    "total_duration": 710,
+                    "carbon_emissions": {
+                        "this_flight": 372000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 0
+                    },
+                    "price": 798,
+                    "type": "One way",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+                    "booking_token": "WyJDalJJWkdwUFZXeHVXR3gzWmxWQlNVbDJTbmRDUnkwdExTMHRMUzB0TFMxd2FubDFNMEZCUVVGQlIzSnlVVXN3VGw5cGMyOUJFZ3RNU0RVMk9YeFdURGt3TkJvTENPUHVCQkFDR2dOVlUwUTRISERqN2dRPSIsW1siTE9TIiwiMjAyNi0xMS0wNCIsIkZSQSIsbnVsbCwiTEgiLCI1NjkiXSxbIkZSQSIsIjIwMjYtMTEtMDUiLCJMSFIiLG51bGwsIlZMIiwiOTA0Il1dXQ=="
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-04 23:05"
+                            },
+                            "arrival_airport": {
+                                "name": "Amsterdam Airport Schiphol",
+                                "id": "AMS",
+                                "time": "2026-11-05 05:50"
+                            },
+                            "duration": 405,
+                            "airplane": "Airbus A330",
+                            "airline": "KLM",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+                            "travel_class": "Economy",
+                            "flight_number": "KL 588",
+                            "legroom": "31 in",
+                            "extensions": [
+                                "Average legroom (31 in)",
+                                "Wi-Fi for a fee",
+                                "In-seat power & USB outlets",
+                                "On-demand video",
+                                "Carbon emissions estimate: 316 kg"
+                            ],
+                            "overnight": true
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Amsterdam Airport Schiphol",
+                                "id": "AMS",
+                                "time": "2026-11-05 07:20"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-05 07:40"
+                            },
+                            "duration": 80,
+                            "airplane": "Embraer 195 E2",
+                            "airline": "KLM",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+                            "travel_class": "Economy",
+                            "flight_number": "KL 1001",
+                            "legroom": "29 in",
+                            "extensions": [
+                                "Below average legroom (29 in)",
+                                "In-seat USB outlet",
+                                "Carbon emissions estimate: 50 kg"
+                            ],
+                            "plane_and_crew_by": "KLM Cityhopper"
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 90,
+                            "name": "Amsterdam Airport Schiphol",
+                            "id": "AMS"
+                        }
+                    ],
+                    "total_duration": 575,
+                    "carbon_emissions": {
+                        "this_flight": 367000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": -1
+                    },
+                    "price": 1078,
+                    "type": "One way",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+                    "booking_token": "WyJDalJJWkdwUFZXeHVXR3gzWmxWQlNVbDJTbmRDUnkwdExTMHRMUzB0TFMxd2FubDFNMEZCUVVGQlIzSnlVVXN3VGw5cGMyOUJFZ3hMVERVNE9IeExUREV3TURFYUN3anF5UVlRQWhvRFZWTkVPQnh3NnNrRyIsW1siTE9TIiwiMjAyNi0xMS0wNCIsIkFNUyIsbnVsbCwiS0wiLCI1ODgiXSxbIkFNUyIsIjIwMjYtMTEtMDUiLCJMSFIiLG51bGwsIktMIiwiMTAwMSJdXV0="
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-04 23:55"
+                            },
+                            "arrival_airport": {
+                                "name": "A\u00e9roport de Paris-Charles de Gaulle",
+                                "id": "CDG",
+                                "time": "2026-11-05 06:40"
+                            },
+                            "duration": 405,
+                            "airplane": "Airbus A350",
+                            "airline": "Air France",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png",
+                            "travel_class": "Economy",
+                            "flight_number": "AF 149",
+                            "legroom": "31 in",
+                            "extensions": [
+                                "Average legroom (31 in)",
+                                "In-seat USB outlet",
+                                "On-demand video",
+                                "Carbon emissions estimate: 303 kg"
+                            ],
+                            "overnight": true
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "A\u00e9roport de Paris-Charles de Gaulle",
+                                "id": "CDG",
+                                "time": "2026-11-05 10:00"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-05 10:30"
+                            },
+                            "duration": 90,
+                            "airplane": "Airbus A220-300 Passenger",
+                            "airline": "Air France",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png",
+                            "travel_class": "Economy",
+                            "flight_number": "AF 1580",
+                            "legroom": "30 in",
+                            "extensions": [
+                                "Average legroom (30 in)",
+                                "In-seat USB outlet",
+                                "Carbon emissions estimate: 54 kg"
+                            ]
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 200,
+                            "name": "A\u00e9roport de Paris-Charles de Gaulle",
+                            "id": "CDG"
+                        }
+                    ],
+                    "total_duration": 695,
+                    "carbon_emissions": {
+                        "this_flight": 358000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": -4
+                    },
+                    "price": 1079,
+                    "type": "One way",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png",
+                    "booking_token": "WyJDalJJWkdwUFZXeHVXR3gzWmxWQlNVbDJTbmRDUnkwdExTMHRMUzB0TFMxd2FubDFNMEZCUVVGQlIzSnlVVXN3VGw5cGMyOUJFZ3hCUmpFME9YeEJSakUxT0RBYUN3all5Z1lRQWhvRFZWTkVPQnh3Mk1vRyIsW1siTE9TIiwiMjAyNi0xMS0wNCIsIkNERyIsbnVsbCwiQUYiLCIxNDkiXSxbIkNERyIsIjIwMjYtMTEtMDUiLCJMSFIiLG51bGwsIkFGIiwiMTU4MCJdXV0="
+                }
+            ],
+            "price_insights": {
+                "lowest_price": 484,
+                "price_level": "high",
+                "typical_price_range": [
+                    380,
+                    450
+                ],
+                "price_history": [
+                    [
+                        1788562800,
+                        420
+                    ],
+                    [
+                        1788649200,
+                        421
+                    ],
+                    [
+                        1788735600,
+                        421
+                    ],
+                    [
+                        1788822000,
+                        421
+                    ],
+                    [
+                        1788908400,
+                        409
+                    ],
+                    [
+                        1788994800,
+                        409
+                    ],
+                    [
+                        1789081200,
+                        408
+                    ],
+                    [
+                        1789167600,
+                        410
+                    ],
+                    [
+                        1789254000,
+                        410
+                    ],
+                    [
+                        1789340400,
+                        410
+                    ],
+                    [
+                        1789426800,
+                        410
+                    ],
+                    [
+                        1789513200,
+                        410
+                    ],
+                    [
+                        1789599600,
+                        410
+                    ],
+                    [
+                        1789686000,
+                        409
+                    ],
+                    [
+                        1789772400,
+                        408
+                    ],
+                    [
+                        1789858800,
+                        406
+                    ],
+                    [
+                        1789945200,
+                        385
+                    ],
+                    [
+                        1790031600,
+                        383
+                    ],
+                    [
+                        1790118000,
+                        381
+                    ],
+                    [
+                        1790204400,
+                        383
+                    ],
+                    [
+                        1790290800,
+                        383
+                    ],
+                    [
+                        1790377200,
+                        384
+                    ],
+                    [
+                        1790463600,
+                        384
+                    ],
+                    [
+                        1790550000,
+                        383
+                    ],
+                    [
+                        1790636400,
+                        381
+                    ],
+                    [
+                        1790722800,
+                        381
+                    ],
+                    [
+                        1790809200,
+                        379
+                    ],
+                    [
+                        1790895600,
+                        379
+                    ],
+                    [
+                        1790982000,
+                        379
+                    ],
+                    [
+                        1791068400,
+                        380
+                    ],
+                    [
+                        1791154800,
+                        378
+                    ],
+                    [
+                        1791241200,
+                        377
+                    ],
+                    [
+                        1791327600,
+                        379
+                    ],
+                    [
+                        1791414000,
+                        379
+                    ],
+                    [
+                        1791500400,
+                        379
+                    ],
+                    [
+                        1791586800,
+                        379
+                    ],
+                    [
+                        1791673200,
+                        379
+                    ],
+                    [
+                        1791759600,
+                        377
+                    ],
+                    [
+                        1791846000,
+                        377
+                    ],
+                    [
+                        1791932400,
+                        377
+                    ],
+                    [
+                        1792018800,
+                        391
+                    ],
+                    [
+                        1792105200,
+                        380
+                    ],
+                    [
+                        1792191600,
+                        381
+                    ],
+                    [
+                        1792278000,
+                        393
+                    ],
+                    [
+                        1792364400,
+                        392
+                    ],
+                    [
+                        1792450800,
+                        392
+                    ],
+                    [
+                        1792537200,
+                        393
+                    ],
+                    [
+                        1792623600,
+                        433
+                    ],
+                    [
+                        1792710000,
+                        380
+                    ],
+                    [
+                        1792796400,
+                        429
+                    ],
+                    [
+                        1792882800,
+                        392
+                    ],
+                    [
+                        1792969200,
+                        467
+                    ],
+                    [
+                        1793055600,
+                        466
+                    ],
+                    [
+                        1793142000,
+                        390
+                    ],
+                    [
+                        1793228400,
+                        393
+                    ],
+                    [
+                        1793314800,
+                        478
+                    ],
+                    [
+                        1793401200,
+                        479
+                    ],
+                    [
+                        1793487600,
+                        480
+                    ],
+                    [
+                        1793574000,
+                        470
+                    ],
+                    [
+                        1793660400,
+                        481
+                    ],
+                    [
+                        1793746800,
+                        484
+                    ]
+                ]
+            },
+            "airports": [
+                {
+                    "departure": [
+                        {
+                            "airport": {
+                                "id": "LOS",
+                                "name": "Murtala Muhammed International Airport"
+                            },
+                            "city": "Lagos",
+                            "country": "Nigeria",
+                            "country_code": "NG",
+                            "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBnUfOygrYQsjGW-B2zT6HBY3EzqAF8DCm6DIm0wLPe3fru4Kvw9hwY9fBjFbgFA2Rfnz6X6rWizAHAg",
+                            "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSA66dD8vEKUJUCa4JRDXFQrLGq8Et7vl4NOzsSjymNvJtDm_Vo2dbf49ihiL6EMSup6sgS2Lx6AtyQbc8wsDrzfAAGqVY9Z3QMoKsgfWE"
+                        }
+                    ],
+                    "arrival": [
+                        {
+                            "airport": {
+                                "id": "LHR",
+                                "name": "Heathrow Airport"
+                            },
+                            "city": "London",
+                            "country": "United Kingdom",
+                            "country_code": "GB",
+                            "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpN9RbtOSTDqKIPxWc_D6rdSysaWVh6d-NW7yz7yFXKRwh5RN5BpNIoXEwH1XVcFdLWqn6Sm8_Y_zmeg",
+                            "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYH83YXny8hR4M7k5BMFq4vUT6LNtVABQzgs2pg-hcpSZq3oMBOQK3xh591AAJv2Qx4uvFZUGqOVt4kuoCUOklISunmndJleOoSef_7QE"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    {
+        "fetched_at": "2026-11-06T18:34:22.366328",
+        "fingerprint": "c36474569060fa7828c6785afdcf1b2568278b1e4339a52ad7378a40dab7fa2f",
+        "results": {
+            "search_metadata": {
+                "id": "6aee0f97972558e4239bbbf0",
+                "status": "Success",
+                "json_endpoint": "https://serpapi.com/searches/xq2_lBCWE1vGTNw47Ujekn6r2AWzjNy__zzcQVIwvIM/6aee0f97972558e4239bbbf0.json",
+                "markdown_endpoint": "https://serpapi.com/searches/xq2_lBCWE1vGTNw47Ujekn6r2AWzjNy__zzcQVIwvIM/6aee0f97972558e4239bbbf0.md",
+                "created_at": "2026-11-06 17:34:15 UTC",
+                "processed_at": "2026-11-06 17:34:15 UTC",
+                "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI2LTExLTA3agcIARIDTE9TcgcIARIDTEhSQAFIAXABmAEC&tfu=EgIIAQ",
+                "raw_html_file": "https://serpapi.com/searches/xq2_lBCWE1vGTNw47Ujekn6r2AWzjNy__zzcQVIwvIM/6aee0f97972558e4239bbbf0.html",
+                "prettify_html_file": "https://serpapi.com/searches/xq2_lBCWE1vGTNw47Ujekn6r2AWzjNy__zzcQVIwvIM/6aee0f97972558e4239bbbf0.prettify",
+                "total_time_taken": 6.11
+            },
+            "search_parameters": {
+                "engine": "google_flights",
+                "hl": "en",
+                "gl": "us",
+                "type": "2",
+                "departure_id": "LOS",
+                "arrival_id": "LHR",
+                "outbound_date": "2026-11-07",
+                "currency": "USD"
+            },
+            "best_flights": [
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 06:45"
+                            },
+                            "arrival_airport": {
+                                "name": "Casablanca Mohammed V International Airport",
+                                "id": "CMN",
+                                "time": "2026-11-07 10:30"
+                            },
+                            "duration": 285,
+                            "airplane": "Boeing 737MAX 8 Passenger",
+                            "airline": "Royal Air Maroc",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AT.png",
+                            "travel_class": "Economy",
+                            "flight_number": "AT 554",
+                            "legroom": "32 in",
+                            "extensions": [
+                                "Above average legroom (32 in)",
+                                "In-seat power & USB outlets",
+                                "Carbon emissions estimate: 238 kg"
+                            ]
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Casablanca Mohammed V International Airport",
+                                "id": "CMN",
+                                "time": "2026-11-07 12:25"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-07 15:50"
+                            },
+                            "duration": 205,
+                            "airplane": "Boeing 737MAX 8 Passenger",
+                            "airline": "Royal Air Maroc",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AT.png",
+                            "travel_class": "Economy",
+                            "flight_number": "AT 800",
+                            "legroom": "32 in",
+                            "extensions": [
+                                "Above average legroom (32 in)",
+                                "In-seat power & USB outlets",
+                                "Carbon emissions estimate: 170 kg"
+                            ]
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 115,
+                            "name": "Casablanca Mohammed V International Airport",
+                            "id": "CMN"
+                        }
+                    ],
+                    "total_duration": 605,
+                    "carbon_emissions": {
+                        "this_flight": 410000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 11
+                    },
+                    "price": 638,
+                    "type": "One way",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AT.png",
+                    "booking_token": "WyJDalJJTmpaZmJYZDNWRFZETjBGQlFrbzFTVkZDUnkwdExTMHRMUzB0TFMxdmEyRjJNa0ZCUVVGQlIzSjFSRFYzVG1odk1GZEJFZ3RCVkRVMU5IeEJWRGd3TUJvTENKbnlBeEFDR2dOVlUwUTRISENaOGdNPSIsW1siTE9TIiwiMjAyNi0xMS0wNyIsIkNNTiIsbnVsbCwiQVQiLCI1NTQiXSxbIkNNTiIsIjIwMjYtMTEtMDciLCJMSFIiLG51bGwsIkFUIiwiODAwIl1dXQ=="
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 09:20"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-07 15:20"
+                            },
+                            "duration": 420,
+                            "airplane": "Boeing 787",
+                            "airline": "Virgin Atlantic",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/VS.png",
+                            "travel_class": "Economy",
+                            "flight_number": "VS 412",
+                            "legroom": "31 in",
+                            "extensions": [
+                                "Average legroom (31 in)",
+                                "Wi-Fi for a fee",
+                                "In-seat power & USB outlets",
+                                "On-demand video",
+                                "Carbon emissions estimate: 343 kg"
+                            ]
+                        }
+                    ],
+                    "total_duration": 420,
+                    "carbon_emissions": {
+                        "this_flight": 344000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": -7
+                    },
+                    "price": 739,
+                    "type": "One way",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/VS.png",
+                    "booking_token": "WyJDalJJTmpaZmJYZDNWRFZETjBGQlFrbzFTVkZDUnkwdExTMHRMUzB0TFMxdmEyRjJNa0ZCUVVGQlIzSjFSRFYzVG1odk1GZEJFZ1ZXVXpReE1ob0xDUERBQkJBQ0dnTlZVMFE0SEhEd3dBUT0iLFtbIkxPUyIsIjIwMjYtMTEtMDciLCJMSFIiLG51bGwsIlZTIiwiNDEyIl1dXQ=="
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 23:05"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-08 04:50"
+                            },
+                            "duration": 405,
+                            "airplane": "Boeing 787-10",
+                            "airline": "British Airways",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+                            "travel_class": "Economy",
+                            "flight_number": "BA 74",
+                            "legroom": "31 in",
+                            "extensions": [
+                                "Average legroom (31 in)",
+                                "Wi-Fi for a fee",
+                                "In-seat power & USB outlets",
+                                "On-demand video",
+                                "Carbon emissions estimate: 265 kg"
+                            ],
+                            "overnight": true
+                        }
+                    ],
+                    "total_duration": 405,
+                    "carbon_emissions": {
+                        "this_flight": 265000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": -29
+                    },
+                    "price": 1066,
+                    "type": "One way",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+                    "booking_token": "WyJDalJJTmpaZmJYZDNWRFZETjBGQlFrbzFTVkZDUnkwdExTMHRMUzB0TFMxdmEyRjJNa0ZCUVVGQlIzSjFSRFYzVG1odk1GZEJFZ1pDUVRjMEl6RWFDd2pvd0FZUUFob0RWVk5FT0J4dzZNQUciLFtbIkxPUyIsIjIwMjYtMTEtMDciLCJMSFIiLG51bGwsIkJBIiwiNzQiXV1d"
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 23:05"
+                            },
+                            "arrival_airport": {
+                                "name": "Amsterdam Airport Schiphol",
+                                "id": "AMS",
+                                "time": "2026-11-08 05:50"
+                            },
+                            "duration": 405,
+                            "airplane": "Airbus A330",
+                            "airline": "KLM",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+                            "travel_class": "Economy",
+                            "flight_number": "KL 588",
+                            "legroom": "31 in",
+                            "extensions": [
+                                "Average legroom (31 in)",
+                                "Wi-Fi for a fee",
+                                "In-seat USB outlet",
+                                "On-demand video",
+                                "Carbon emissions estimate: 391 kg"
+                            ],
+                            "overnight": true
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Amsterdam Airport Schiphol",
+                                "id": "AMS",
+                                "time": "2026-11-08 07:20"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-08 07:40"
+                            },
+                            "duration": 80,
+                            "airplane": "Airbus A321neo",
+                            "airline": "KLM",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+                            "travel_class": "Economy",
+                            "flight_number": "KL 1001",
+                            "legroom": "29 in",
+                            "extensions": [
+                                "Below average legroom (29 in)",
+                                "Free Wi-Fi",
+                                "In-seat USB outlet",
+                                "Carbon emissions estimate: 38 kg"
+                            ]
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 90,
+                            "name": "Amsterdam Airport Schiphol",
+                            "id": "AMS"
+                        }
+                    ],
+                    "total_duration": 575,
+                    "carbon_emissions": {
+                        "this_flight": 430000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 16
+                    },
+                    "price": 1077,
+                    "type": "One way",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+                    "booking_token": "WyJDalJJTmpaZmJYZDNWRFZETjBGQlFrbzFTVkZDUnkwdExTMHRMUzB0TFMxdmEyRjJNa0ZCUVVGQlIzSjFSRFYzVG1odk1GZEJFZ3hMVERVNE9IeExUREV3TURFYUN3aXF5UVlRQWhvRFZWTkVPQnh3cXNrRyIsW1siTE9TIiwiMjAyNi0xMS0wNyIsIkFNUyIsbnVsbCwiS0wiLCI1ODgiXSxbIkFNUyIsIjIwMjYtMTEtMDgiLCJMSFIiLG51bGwsIktMIiwiMTAwMSJdXV0="
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 23:55"
+                            },
+                            "arrival_airport": {
+                                "name": "A\u00e9roport de Paris-Charles de Gaulle",
+                                "id": "CDG",
+                                "time": "2026-11-08 06:40"
+                            },
+                            "duration": 405,
+                            "airplane": "Airbus A350",
+                            "airline": "Air France",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png",
+                            "travel_class": "Economy",
+                            "flight_number": "AF 149",
+                            "legroom": "31 in",
+                            "extensions": [
+                                "Average legroom (31 in)",
+                                "In-seat USB outlet",
+                                "On-demand video",
+                                "Carbon emissions estimate: 303 kg"
+                            ],
+                            "overnight": true
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "A\u00e9roport de Paris-Charles de Gaulle",
+                                "id": "CDG",
+                                "time": "2026-11-08 10:00"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-08 10:30"
+                            },
+                            "duration": 90,
+                            "airplane": "Airbus A220-300 Passenger",
+                            "airline": "Air France",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png",
+                            "travel_class": "Economy",
+                            "flight_number": "AF 1580",
+                            "legroom": "30 in",
+                            "extensions": [
+                                "Average legroom (30 in)",
+                                "In-seat USB outlet",
+                                "Carbon emissions estimate: 54 kg"
+                            ]
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 200,
+                            "name": "A\u00e9roport de Paris-Charles de Gaulle",
+                            "id": "CDG"
+                        }
+                    ],
+                    "total_duration": 695,
+                    "carbon_emissions": {
+                        "this_flight": 358000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": -4
+                    },
+                    "price": 1078,
+                    "type": "One way",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png",
+                    "booking_token": "WyJDalJJTmpaZmJYZDNWRFZETjBGQlFrbzFTVkZDUnkwdExTMHRMUzB0TFMxdmEyRjJNa0ZCUVVGQlIzSjFSRFYzVG1odk1GZEJFZ3hCUmpFME9YeEJSakUxT0RBYUN3aVl5Z1lRQWhvRFZWTkVPQnh3bU1vRyIsW1siTE9TIiwiMjAyNi0xMS0wNyIsIkNERyIsbnVsbCwiQUYiLCIxNDkiXSxbIkNERyIsIjIwMjYtMTEtMDgiLCJMSFIiLG51bGwsIkFGIiwiMTU4MCJdXV0="
+                }
+            ],
+            "other_flights": [
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 09:15"
+                            },
+                            "arrival_airport": {
+                                "name": "Hamad International Airport",
+                                "id": "DOH",
+                                "time": "2026-11-07 18:05"
+                            },
+                            "duration": 410,
+                            "airplane": "Boeing 787",
+                            "airline": "Qatar Airways",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+                            "travel_class": "Economy",
+                            "flight_number": "QR 1408",
+                            "legroom": "31 in",
+                            "extensions": [
+                                "Average legroom (31 in)",
+                                "Wi-Fi for a fee",
+                                "In-seat power & USB outlets",
+                                "On-demand video",
+                                "Carbon emissions estimate: 394 kg"
+                            ]
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Hamad International Airport",
+                                "id": "DOH",
+                                "time": "2026-11-08 02:00"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-08 06:25"
+                            },
+                            "duration": 445,
+                            "airplane": "Airbus A380",
+                            "airline": "Qatar Airways",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+                            "travel_class": "Economy",
+                            "flight_number": "QR 11",
+                            "ticket_also_sold_by": [
+                                "British Airways"
+                            ],
+                            "legroom": "31 in",
+                            "extensions": [
+                                "Average legroom (31 in)",
+                                "Wi-Fi for a fee",
+                                "In-seat power & USB outlets",
+                                "On-demand video",
+                                "Carbon emissions estimate: 422 kg"
+                            ],
+                            "overnight": true,
+                            "often_delayed_by_over_30_min": true
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 475,
+                            "name": "Hamad International Airport",
+                            "id": "DOH"
+                        }
+                    ],
+                    "total_duration": 1330,
+                    "carbon_emissions": {
+                        "this_flight": 817000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 120
+                    },
+                    "price": 480,
+                    "type": "One way",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+                    "booking_token": "WyJDalJJTmpaZmJYZDNWRFZETjBGQlFrbzFTVkZDUnkwdExTMHRMUzB0TFMxdmEyRjJNa0ZCUVVGQlIzSjFSRFYzVG1odk1GZEJFZ3RSVWpFME1EaDhVVkl4TVJvTENMajJBaEFDR2dOVlUwUTRISEM0OWdJPSIsW1siTE9TIiwiMjAyNi0xMS0wNyIsIkRPSCIsbnVsbCwiUVIiLCIxNDA4Il0sWyJET0giLCIyMDI2LTExLTA4IiwiTEhSIixudWxsLCJRUiIsIjExIl1dXQ=="
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 12:30"
+                            },
+                            "arrival_airport": {
+                                "name": "Jomo Kenyatta International Airport",
+                                "id": "NBO",
+                                "time": "2026-11-07 19:50"
+                            },
+                            "duration": 320,
+                            "airplane": "Boeing 787",
+                            "airline": "Kenya Airways",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+                            "travel_class": "Economy",
+                            "flight_number": "KQ 533",
+                            "legroom": "32 in",
+                            "extensions": [
+                                "Above average legroom (32 in)",
+                                "In-seat power & USB outlets",
+                                "On-demand video",
+                                "Carbon emissions estimate: 256 kg"
+                            ],
+                            "often_delayed_by_over_30_min": true
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Jomo Kenyatta International Airport",
+                                "id": "NBO",
+                                "time": "2026-11-08 09:10"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-08 15:30"
+                            },
+                            "duration": 560,
+                            "airplane": "Boeing 777",
+                            "airline": "Kenya Airways",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+                            "travel_class": "Economy",
+                            "flight_number": "KQ 100",
+                            "legroom": "31 in",
+                            "extensions": [
+                                "Average legroom (31 in)",
+                                "In-seat power & USB outlets",
+                                "On-demand video",
+                                "Carbon emissions estimate: 490 kg"
+                            ]
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 800,
+                            "name": "Jomo Kenyatta International Airport",
+                            "id": "NBO"
+                        }
+                    ],
+                    "total_duration": 1680,
+                    "carbon_emissions": {
+                        "this_flight": 748000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 102
+                    },
+                    "price": 483,
+                    "type": "One way",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+                    "booking_token": "WyJDalJJTmpaZmJYZDNWRFZETjBGQlFrbzFTVkZDUnkwdExTMHRMUzB0TFMxdmEyRjJNa0ZCUVVGQlIzSjFSRFYzVG1odk1GZEJFZ3RMVVRVek0zeExVVEV3TUJvTENKSDVBaEFDR2dOVlUwUTRISENSK1FJPSIsW1siTE9TIiwiMjAyNi0xMS0wNyIsIk5CTyIsbnVsbCwiS1EiLCI1MzMiXSxbIk5CTyIsIjIwMjYtMTEtMDgiLCJMSFIiLG51bGwsIktRIiwiMTAwIl1dXQ=="
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 06:45"
+                            },
+                            "arrival_airport": {
+                                "name": "Casablanca Mohammed V International Airport",
+                                "id": "CMN",
+                                "time": "2026-11-07 10:30"
+                            },
+                            "duration": 285,
+                            "airplane": "Boeing 737MAX 8 Passenger",
+                            "airline": "Royal Air Maroc",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AT.png",
+                            "travel_class": "Economy",
+                            "flight_number": "AT 554",
+                            "legroom": "32 in",
+                            "extensions": [
+                                "Above average legroom (32 in)",
+                                "In-seat power & USB outlets",
+                                "Carbon emissions estimate: 238 kg"
+                            ]
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Casablanca Mohammed V International Airport",
+                                "id": "CMN",
+                                "time": "2026-11-07 13:35"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-07 17:00"
+                            },
+                            "duration": 205,
+                            "airplane": "Boeing 737MAX 8 Passenger",
+                            "airline": "Royal Air Maroc",
+                            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AT.png",
+                            "travel_class": "Economy",
+                            "flight_number": "AT 806",
+                            "legroom": "32 in",
+                            "extensions": [
+                                "Above average legroom (32 in)",
+                                "In-seat power & USB outlets",
+                                "Carbon emissions estimate: 170 kg"
+                            ]
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 185,
+                            "name": "Casablanca Mohammed V International Airport",
+                            "id": "CMN"
+                        }
+                    ],
+                    "total_duration": 675,
+                    "carbon_emissions": {
+                        "this_flight": 410000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 11
+                    },
+                    "price": 577,
+                    "type": "One way",
+                    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AT.png",
+                    "booking_token": "WyJDalJJTmpaZmJYZDNWRFZETjBGQlFrbzFTVkZDUnkwdExTMHRMUzB0TFMxdmEyRjJNa0ZCUVVGQlIzSjFSRFYzVG1odk1GZEJFZ3RCVkRVMU5IeEJWRGd3TmhvTENORENBeEFDR2dOVlUwUTRISERRd2dNPSIsW1siTE9TIiwiMjAyNi0xMS0wNyIsIkNNTiIsbnVsbCwiQVQiLCI1NTQiXSxbIkNNTiIsIjIwMjYtMTEtMDciLCJMSFIiLG51bGwsIkFUIiwiODA2Il1dXQ=="
+                }
+            ],
+            "price_insights": {
+                "lowest_price": 480,
+                "price_level": "high",
+                "typical_price_range": [
+                    380,
+                    445
+                ],
+                "price_history": [
+                    [
+                        1788735600,
+                        421
+                    ],
+                    [
+                        1788822000,
+                        421
+                    ],
+                    [
+                        1788908400,
+                        409
+                    ],
+                    [
+                        1788994800,
+                        409
+                    ],
+                    [
+                        1789081200,
+                        408
+                    ],
+                    [
+                        1789167600,
+                        410
+                    ],
+                    [
+                        1789254000,
+                        410
+                    ],
+                    [
+                        1789340400,
+                        410
+                    ],
+                    [
+                        1789426800,
+                        410
+                    ],
+                    [
+                        1789513200,
+                        410
+                    ],
+                    [
+                        1789599600,
+                        410
+                    ],
+                    [
+                        1789686000,
+                        409
+                    ],
+                    [
+                        1789772400,
+                        408
+                    ],
+                    [
+                        1789858800,
+                        408
+                    ],
+                    [
+                        1789945200,
+                        385
+                    ],
+                    [
+                        1790031600,
+                        383
+                    ],
+                    [
+                        1790118000,
+                        381
+                    ],
+                    [
+                        1790204400,
+                        383
+                    ],
+                    [
+                        1790290800,
+                        383
+                    ],
+                    [
+                        1790377200,
+                        384
+                    ],
+                    [
+                        1790463600,
+                        384
+                    ],
+                    [
+                        1790550000,
+                        383
+                    ],
+                    [
+                        1790636400,
+                        381
+                    ],
+                    [
+                        1790722800,
+                        381
+                    ],
+                    [
+                        1790809200,
+                        379
+                    ],
+                    [
+                        1790895600,
+                        379
+                    ],
+                    [
+                        1790982000,
+                        379
+                    ],
+                    [
+                        1791068400,
+                        380
+                    ],
+                    [
+                        1791154800,
+                        378
+                    ],
+                    [
+                        1791241200,
+                        377
+                    ],
+                    [
+                        1791327600,
+                        379
+                    ],
+                    [
+                        1791414000,
+                        379
+                    ],
+                    [
+                        1791500400,
+                        379
+                    ],
+                    [
+                        1791586800,
+                        379
+                    ],
+                    [
+                        1791673200,
+                        379
+                    ],
+                    [
+                        1791759600,
+                        377
+                    ],
+                    [
+                        1791846000,
+                        377
+                    ],
+                    [
+                        1791932400,
+                        377
+                    ],
+                    [
+                        1792018800,
+                        378
+                    ],
+                    [
+                        1792105200,
+                        380
+                    ],
+                    [
+                        1792191600,
+                        381
+                    ],
+                    [
+                        1792278000,
+                        391
+                    ],
+                    [
+                        1792364400,
+                        391
+                    ],
+                    [
+                        1792450800,
+                        392
+                    ],
+                    [
+                        1792537200,
+                        393
+                    ],
+                    [
+                        1792623600,
+                        392
+                    ],
+                    [
+                        1792710000,
+                        379
+                    ],
+                    [
+                        1792796400,
+                        392
+                    ],
+                    [
+                        1792882800,
+                        392
+                    ],
+                    [
+                        1792969200,
+                        391
+                    ],
+                    [
+                        1793055600,
+                        391
+                    ],
+                    [
+                        1793142000,
+                        445
+                    ],
+                    [
+                        1793228400,
+                        380
+                    ],
+                    [
+                        1793314800,
+                        393
+                    ],
+                    [
+                        1793401200,
+                        393
+                    ],
+                    [
+                        1793487600,
+                        392
+                    ],
+                    [
+                        1793574000,
+                        439
+                    ],
+                    [
+                        1793660400,
+                        469
+                    ],
+                    [
+                        1793746800,
+                        481
+                    ],
+                    [
+                        1793833200,
+                        469
+                    ],
+                    [
+                        1793919600,
+                        480
+                    ]
+                ]
+            },
+            "airports": [
+                {
+                    "departure": [
+                        {
+                            "airport": {
+                                "id": "LOS",
+                                "name": "Murtala Muhammed International Airport"
+                            },
+                            "city": "Lagos",
+                            "country": "Nigeria",
+                            "country_code": "NG",
+                            "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBnUfOygrYQsjGW-B2zT6HBY3EzqAF8DCm6DIm0wLPe3fru4Kvw9hwY9fBjFbgFA2Rfnz6X6rWizAHAg",
+                            "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSA66dD8vEKUJUCa4JRDXFQrLGq8Et7vl4NOzsSjymNvJtDm_Vo2dbf49ihiL6EMSup6sgS2Lx6AtyQbc8wsDrzfAAGqVY9Z3QMoKsgfWE"
+                        }
+                    ],
+                    "arrival": [
+                        {
+                            "airport": {
+                                "id": "LHR",
+                                "name": "Heathrow Airport"
+                            },
+                            "city": "London",
+                            "country": "United Kingdom",
+                            "country_code": "GB",
+                            "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpN9RbtOSTDqKIPxWc_D6rdSysaWVh6d-NW7yz7yFXKRwh5RN5BpNIoXEwH1XVcFdLWqn6Sm8_Y_zmeg",
+                            "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYH83YXny8hR4M7k5BMFq4vUT6LNtVABQzgs2pg-hcpSZq3oMBOQK3xh591AAJv2Qx4uvFZUGqOVt4kuoCUOklISunmndJleOoSef_7QE"
+                        }
+                    ]
+                }
+            ]
+        }
     }
 ]

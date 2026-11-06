@@ -5,6 +5,7 @@ from datetime import datetime
 
 RAW_DATA_PATH = Path("data/raw/flights.json")
 
+
 def load_raw_data() -> list[dict]:
         """Load all previously saved flight search runs from the JSON file.
 
@@ -28,7 +29,7 @@ def generate_fingerprints(results: dict) -> str:
         flight_data = {
                 "best_flights": results.get("best_flights", []),
                 "other_flights": results.get("other_flights", []),
-                "price_insights": results.get("price_insights", [])
+                "price_insights": results.get("price_insights")
         }
 
         serialized_data = json.dumps(
@@ -49,30 +50,29 @@ def save_raw_data(results: dict) -> bool:
         new run to the existing collection history.
         """
 
-        try:
-                runs = load_raw_data()
+        runs = load_raw_data()
 
-                fingerprint = generate_fingerprints(results)
+        fingerprint = generate_fingerprints(results)
 
-                for run in runs:
-                        if run.get("fingerprint") == fingerprint:
-                                print("Duplicate flight data detected. Skipping save.")
-                                return False
+        for run in runs:
+                if run.get("fingerprint") == fingerprint:
+                        print(
+                                "Duplicate flight data detected. Skipping save. "
+                                f"It matches the run saved at {run['fetched_at']}"
+                                )
+                        return False
 
-                run = {
-                        "fetched_at": datetime.now().isoformat(),
-                        "fingerprint": fingerprint,
-                        "results": results
-                }
+        run = {
+                "fetched_at": datetime.now().isoformat(),
+                "fingerprint": fingerprint,
+                "results": results
+        }
 
-                runs.append(run)
+        runs.append(run)
 
-                RAW_DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
+        RAW_DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
 
-                with open(RAW_DATA_PATH, "w") as file:
-                        json.dump(runs, file, indent=4, default=dict)
+        with open(RAW_DATA_PATH, "w") as file:
+                json.dump(runs, file, indent=4, default=str)
 
-                return True
-        
-        except Exception:
-                raise 
+        return True
