@@ -3,7 +3,7 @@ import os
 from datetime import datetime
 import argparse
 from dotenv import load_dotenv
-from storage import save_raw_data
+from raw_storage import save_raw_data
 from extractor import extract_raw_data
 
 load_dotenv()

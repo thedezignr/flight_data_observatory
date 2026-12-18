@@ -3,7 +3,8 @@ import hashlib
 from pathlib import Path
 from datetime import datetime
 
-RAW_DATA_PATH = Path("data/raw/flights.json")
+
+RAW_DATA_PATH = Path("../data/raw/flights.json")
 
 
 def load_raw_data() -> list[dict]:

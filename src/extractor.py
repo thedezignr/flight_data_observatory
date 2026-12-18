@@ -18,7 +18,11 @@ def extract_raw_data(results: dict) -> dict:
                 "search_parameters": results.get("search_parameters", {}),
                 "best_flights": [],
                 "other_flights": [],
-                "price_insights": results.get("price_insights")
+                "price_insights": {
+                        "lowest_price": results.get("price_insights", {}).get("lowest_price"),
+                        "price_level": results.get("price_insights", {}).get("price_level"),
+                        "typical_price_range": results.get("price_insights", {}).get("typical_price_range")
+                }
         }
 
         fields_to_keep = [

@@ -5486,5 +5486,1089 @@
                 }
             ]
         }
+    },
+    {
+        "fetched_at": "2026-11-06T19:11:22.616016",
+        "fingerprint": "b84bccf1326294d8d25c1899702ffb7e51c25b3e3e221fa15f487fda16d5621d",
+        "results": {
+            "search_metadata": {
+                "id": "6aee0f97972558e4239bbbf0",
+                "status": "Success",
+                "created_at": "2026-11-06 17:34:15 UTC",
+                "total_time_taken": 6.11
+            },
+            "search_parameters": {
+                "engine": "google_flights",
+                "hl": "en",
+                "gl": "us",
+                "type": "2",
+                "departure_id": "LOS",
+                "arrival_id": "LHR",
+                "outbound_date": "2026-11-07",
+                "currency": "USD"
+            },
+            "best_flights": [
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 06:45"
+                            },
+                            "arrival_airport": {
+                                "name": "Casablanca Mohammed V International Airport",
+                                "id": "CMN",
+                                "time": "2026-11-07 10:30"
+                            },
+                            "duration": 285,
+                            "airplane": "Boeing 737MAX 8 Passenger",
+                            "airline": "Royal Air Maroc",
+                            "travel_class": "Economy",
+                            "flight_number": "AT 554"
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Casablanca Mohammed V International Airport",
+                                "id": "CMN",
+                                "time": "2026-11-07 12:25"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-07 15:50"
+                            },
+                            "duration": 205,
+                            "airplane": "Boeing 737MAX 8 Passenger",
+                            "airline": "Royal Air Maroc",
+                            "travel_class": "Economy",
+                            "flight_number": "AT 800"
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 115,
+                            "name": "Casablanca Mohammed V International Airport",
+                            "id": "CMN"
+                        }
+                    ],
+                    "total_duration": 605,
+                    "carbon_emissions": {
+                        "this_flight": 410000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 11
+                    },
+                    "price": 638,
+                    "type": "One way"
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 09:20"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-07 15:20"
+                            },
+                            "duration": 420,
+                            "airplane": "Boeing 787",
+                            "airline": "Virgin Atlantic",
+                            "travel_class": "Economy",
+                            "flight_number": "VS 412"
+                        }
+                    ],
+                    "layovers": [],
+                    "total_duration": 420,
+                    "carbon_emissions": {
+                        "this_flight": 344000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": -7
+                    },
+                    "price": 739,
+                    "type": "One way"
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 23:05"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-08 04:50"
+                            },
+                            "duration": 405,
+                            "airplane": "Boeing 787-10",
+                            "airline": "British Airways",
+                            "travel_class": "Economy",
+                            "flight_number": "BA 74",
+                            "overnight": true
+                        }
+                    ],
+                    "layovers": [],
+                    "total_duration": 405,
+                    "carbon_emissions": {
+                        "this_flight": 265000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": -29
+                    },
+                    "price": 1066,
+                    "type": "One way"
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 23:05"
+                            },
+                            "arrival_airport": {
+                                "name": "Amsterdam Airport Schiphol",
+                                "id": "AMS",
+                                "time": "2026-11-08 05:50"
+                            },
+                            "duration": 405,
+                            "airplane": "Airbus A330",
+                            "airline": "KLM",
+                            "travel_class": "Economy",
+                            "flight_number": "KL 588",
+                            "overnight": true
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Amsterdam Airport Schiphol",
+                                "id": "AMS",
+                                "time": "2026-11-08 07:20"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-08 07:40"
+                            },
+                            "duration": 80,
+                            "airplane": "Airbus A321neo",
+                            "airline": "KLM",
+                            "travel_class": "Economy",
+                            "flight_number": "KL 1001"
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 90,
+                            "name": "Amsterdam Airport Schiphol",
+                            "id": "AMS"
+                        }
+                    ],
+                    "total_duration": 575,
+                    "carbon_emissions": {
+                        "this_flight": 430000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 16
+                    },
+                    "price": 1077,
+                    "type": "One way"
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 23:55"
+                            },
+                            "arrival_airport": {
+                                "name": "A\u00e9roport de Paris-Charles de Gaulle",
+                                "id": "CDG",
+                                "time": "2026-11-08 06:40"
+                            },
+                            "duration": 405,
+                            "airplane": "Airbus A350",
+                            "airline": "Air France",
+                            "travel_class": "Economy",
+                            "flight_number": "AF 149",
+                            "overnight": true
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "A\u00e9roport de Paris-Charles de Gaulle",
+                                "id": "CDG",
+                                "time": "2026-11-08 10:00"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-08 10:30"
+                            },
+                            "duration": 90,
+                            "airplane": "Airbus A220-300 Passenger",
+                            "airline": "Air France",
+                            "travel_class": "Economy",
+                            "flight_number": "AF 1580"
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 200,
+                            "name": "A\u00e9roport de Paris-Charles de Gaulle",
+                            "id": "CDG"
+                        }
+                    ],
+                    "total_duration": 695,
+                    "carbon_emissions": {
+                        "this_flight": 358000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": -4
+                    },
+                    "price": 1078,
+                    "type": "One way"
+                }
+            ],
+            "other_flights": [
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 09:15"
+                            },
+                            "arrival_airport": {
+                                "name": "Hamad International Airport",
+                                "id": "DOH",
+                                "time": "2026-11-07 18:05"
+                            },
+                            "duration": 410,
+                            "airplane": "Boeing 787",
+                            "airline": "Qatar Airways",
+                            "travel_class": "Economy",
+                            "flight_number": "QR 1408"
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Hamad International Airport",
+                                "id": "DOH",
+                                "time": "2026-11-08 02:00"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-08 06:25"
+                            },
+                            "duration": 445,
+                            "airplane": "Airbus A380",
+                            "airline": "Qatar Airways",
+                            "travel_class": "Economy",
+                            "flight_number": "QR 11",
+                            "ticket_also_sold_by": [
+                                "British Airways"
+                            ],
+                            "overnight": true
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 475,
+                            "name": "Hamad International Airport",
+                            "id": "DOH"
+                        }
+                    ],
+                    "total_duration": 1330,
+                    "carbon_emissions": {
+                        "this_flight": 817000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 120
+                    },
+                    "price": 480,
+                    "type": "One way"
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 12:30"
+                            },
+                            "arrival_airport": {
+                                "name": "Jomo Kenyatta International Airport",
+                                "id": "NBO",
+                                "time": "2026-11-07 19:50"
+                            },
+                            "duration": 320,
+                            "airplane": "Boeing 787",
+                            "airline": "Kenya Airways",
+                            "travel_class": "Economy",
+                            "flight_number": "KQ 533"
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Jomo Kenyatta International Airport",
+                                "id": "NBO",
+                                "time": "2026-11-08 09:10"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-08 15:30"
+                            },
+                            "duration": 560,
+                            "airplane": "Boeing 777",
+                            "airline": "Kenya Airways",
+                            "travel_class": "Economy",
+                            "flight_number": "KQ 100"
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 800,
+                            "name": "Jomo Kenyatta International Airport",
+                            "id": "NBO"
+                        }
+                    ],
+                    "total_duration": 1680,
+                    "carbon_emissions": {
+                        "this_flight": 748000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 102
+                    },
+                    "price": 483,
+                    "type": "One way"
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 06:45"
+                            },
+                            "arrival_airport": {
+                                "name": "Casablanca Mohammed V International Airport",
+                                "id": "CMN",
+                                "time": "2026-11-07 10:30"
+                            },
+                            "duration": 285,
+                            "airplane": "Boeing 737MAX 8 Passenger",
+                            "airline": "Royal Air Maroc",
+                            "travel_class": "Economy",
+                            "flight_number": "AT 554"
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Casablanca Mohammed V International Airport",
+                                "id": "CMN",
+                                "time": "2026-11-07 13:35"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-07 17:00"
+                            },
+                            "duration": 205,
+                            "airplane": "Boeing 737MAX 8 Passenger",
+                            "airline": "Royal Air Maroc",
+                            "travel_class": "Economy",
+                            "flight_number": "AT 806"
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 185,
+                            "name": "Casablanca Mohammed V International Airport",
+                            "id": "CMN"
+                        }
+                    ],
+                    "total_duration": 675,
+                    "carbon_emissions": {
+                        "this_flight": 410000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 11
+                    },
+                    "price": 577,
+                    "type": "One way"
+                }
+            ],
+            "price_insights": {
+                "lowest_price": 480,
+                "price_level": "high",
+                "typical_price_range": [
+                    380,
+                    445
+                ],
+                "price_history": [
+                    [
+                        1788735600,
+                        421
+                    ],
+                    [
+                        1788822000,
+                        421
+                    ],
+                    [
+                        1788908400,
+                        409
+                    ],
+                    [
+                        1788994800,
+                        409
+                    ],
+                    [
+                        1789081200,
+                        408
+                    ],
+                    [
+                        1789167600,
+                        410
+                    ],
+                    [
+                        1789254000,
+                        410
+                    ],
+                    [
+                        1789340400,
+                        410
+                    ],
+                    [
+                        1789426800,
+                        410
+                    ],
+                    [
+                        1789513200,
+                        410
+                    ],
+                    [
+                        1789599600,
+                        410
+                    ],
+                    [
+                        1789686000,
+                        409
+                    ],
+                    [
+                        1789772400,
+                        408
+                    ],
+                    [
+                        1789858800,
+                        408
+                    ],
+                    [
+                        1789945200,
+                        385
+                    ],
+                    [
+                        1790031600,
+                        383
+                    ],
+                    [
+                        1790118000,
+                        381
+                    ],
+                    [
+                        1790204400,
+                        383
+                    ],
+                    [
+                        1790290800,
+                        383
+                    ],
+                    [
+                        1790377200,
+                        384
+                    ],
+                    [
+                        1790463600,
+                        384
+                    ],
+                    [
+                        1790550000,
+                        383
+                    ],
+                    [
+                        1790636400,
+                        381
+                    ],
+                    [
+                        1790722800,
+                        381
+                    ],
+                    [
+                        1790809200,
+                        379
+                    ],
+                    [
+                        1790895600,
+                        379
+                    ],
+                    [
+                        1790982000,
+                        379
+                    ],
+                    [
+                        1791068400,
+                        380
+                    ],
+                    [
+                        1791154800,
+                        378
+                    ],
+                    [
+                        1791241200,
+                        377
+                    ],
+                    [
+                        1791327600,
+                        379
+                    ],
+                    [
+                        1791414000,
+                        379
+                    ],
+                    [
+                        1791500400,
+                        379
+                    ],
+                    [
+                        1791586800,
+                        379
+                    ],
+                    [
+                        1791673200,
+                        379
+                    ],
+                    [
+                        1791759600,
+                        377
+                    ],
+                    [
+                        1791846000,
+                        377
+                    ],
+                    [
+                        1791932400,
+                        377
+                    ],
+                    [
+                        1792018800,
+                        378
+                    ],
+                    [
+                        1792105200,
+                        380
+                    ],
+                    [
+                        1792191600,
+                        381
+                    ],
+                    [
+                        1792278000,
+                        391
+                    ],
+                    [
+                        1792364400,
+                        391
+                    ],
+                    [
+                        1792450800,
+                        392
+                    ],
+                    [
+                        1792537200,
+                        393
+                    ],
+                    [
+                        1792623600,
+                        392
+                    ],
+                    [
+                        1792710000,
+                        379
+                    ],
+                    [
+                        1792796400,
+                        392
+                    ],
+                    [
+                        1792882800,
+                        392
+                    ],
+                    [
+                        1792969200,
+                        391
+                    ],
+                    [
+                        1793055600,
+                        391
+                    ],
+                    [
+                        1793142000,
+                        445
+                    ],
+                    [
+                        1793228400,
+                        380
+                    ],
+                    [
+                        1793314800,
+                        393
+                    ],
+                    [
+                        1793401200,
+                        393
+                    ],
+                    [
+                        1793487600,
+                        392
+                    ],
+                    [
+                        1793574000,
+                        439
+                    ],
+                    [
+                        1793660400,
+                        469
+                    ],
+                    [
+                        1793746800,
+                        481
+                    ],
+                    [
+                        1793833200,
+                        469
+                    ],
+                    [
+                        1793919600,
+                        480
+                    ]
+                ]
+            }
+        }
+    },
+    {
+        "fetched_at": "2026-11-06T19:17:52.555697",
+        "fingerprint": "a1000fb67e36b1444d6b4d4da19c568e3de60fc15092d56de150af425c58ad3f",
+        "results": {
+            "search_metadata": {
+                "id": "6aee0f97972558e4239bbbf0",
+                "status": "Success",
+                "created_at": "2026-11-06 17:34:15 UTC",
+                "total_time_taken": 6.11
+            },
+            "search_parameters": {
+                "engine": "google_flights",
+                "hl": "en",
+                "gl": "us",
+                "type": "2",
+                "departure_id": "LOS",
+                "arrival_id": "LHR",
+                "outbound_date": "2026-11-07",
+                "currency": "USD"
+            },
+            "best_flights": [
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 06:45"
+                            },
+                            "arrival_airport": {
+                                "name": "Casablanca Mohammed V International Airport",
+                                "id": "CMN",
+                                "time": "2026-11-07 10:30"
+                            },
+                            "duration": 285,
+                            "airplane": "Boeing 737MAX 8 Passenger",
+                            "airline": "Royal Air Maroc",
+                            "travel_class": "Economy",
+                            "flight_number": "AT 554"
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Casablanca Mohammed V International Airport",
+                                "id": "CMN",
+                                "time": "2026-11-07 12:25"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-07 15:50"
+                            },
+                            "duration": 205,
+                            "airplane": "Boeing 737MAX 8 Passenger",
+                            "airline": "Royal Air Maroc",
+                            "travel_class": "Economy",
+                            "flight_number": "AT 800"
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 115,
+                            "name": "Casablanca Mohammed V International Airport",
+                            "id": "CMN"
+                        }
+                    ],
+                    "total_duration": 605,
+                    "carbon_emissions": {
+                        "this_flight": 410000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 11
+                    },
+                    "price": 638,
+                    "type": "One way"
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 09:20"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-07 15:20"
+                            },
+                            "duration": 420,
+                            "airplane": "Boeing 787",
+                            "airline": "Virgin Atlantic",
+                            "travel_class": "Economy",
+                            "flight_number": "VS 412"
+                        }
+                    ],
+                    "layovers": [],
+                    "total_duration": 420,
+                    "carbon_emissions": {
+                        "this_flight": 344000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": -7
+                    },
+                    "price": 739,
+                    "type": "One way"
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 23:05"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-08 04:50"
+                            },
+                            "duration": 405,
+                            "airplane": "Boeing 787-10",
+                            "airline": "British Airways",
+                            "travel_class": "Economy",
+                            "flight_number": "BA 74",
+                            "overnight": true
+                        }
+                    ],
+                    "layovers": [],
+                    "total_duration": 405,
+                    "carbon_emissions": {
+                        "this_flight": 265000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": -29
+                    },
+                    "price": 1066,
+                    "type": "One way"
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 23:05"
+                            },
+                            "arrival_airport": {
+                                "name": "Amsterdam Airport Schiphol",
+                                "id": "AMS",
+                                "time": "2026-11-08 05:50"
+                            },
+                            "duration": 405,
+                            "airplane": "Airbus A330",
+                            "airline": "KLM",
+                            "travel_class": "Economy",
+                            "flight_number": "KL 588",
+                            "overnight": true
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Amsterdam Airport Schiphol",
+                                "id": "AMS",
+                                "time": "2026-11-08 07:20"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-08 07:40"
+                            },
+                            "duration": 80,
+                            "airplane": "Airbus A321neo",
+                            "airline": "KLM",
+                            "travel_class": "Economy",
+                            "flight_number": "KL 1001"
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 90,
+                            "name": "Amsterdam Airport Schiphol",
+                            "id": "AMS"
+                        }
+                    ],
+                    "total_duration": 575,
+                    "carbon_emissions": {
+                        "this_flight": 430000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 16
+                    },
+                    "price": 1077,
+                    "type": "One way"
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 23:55"
+                            },
+                            "arrival_airport": {
+                                "name": "A\u00e9roport de Paris-Charles de Gaulle",
+                                "id": "CDG",
+                                "time": "2026-11-08 06:40"
+                            },
+                            "duration": 405,
+                            "airplane": "Airbus A350",
+                            "airline": "Air France",
+                            "travel_class": "Economy",
+                            "flight_number": "AF 149",
+                            "overnight": true
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "A\u00e9roport de Paris-Charles de Gaulle",
+                                "id": "CDG",
+                                "time": "2026-11-08 10:00"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-08 10:30"
+                            },
+                            "duration": 90,
+                            "airplane": "Airbus A220-300 Passenger",
+                            "airline": "Air France",
+                            "travel_class": "Economy",
+                            "flight_number": "AF 1580"
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 200,
+                            "name": "A\u00e9roport de Paris-Charles de Gaulle",
+                            "id": "CDG"
+                        }
+                    ],
+                    "total_duration": 695,
+                    "carbon_emissions": {
+                        "this_flight": 358000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": -4
+                    },
+                    "price": 1078,
+                    "type": "One way"
+                }
+            ],
+            "other_flights": [
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 09:15"
+                            },
+                            "arrival_airport": {
+                                "name": "Hamad International Airport",
+                                "id": "DOH",
+                                "time": "2026-11-07 18:05"
+                            },
+                            "duration": 410,
+                            "airplane": "Boeing 787",
+                            "airline": "Qatar Airways",
+                            "travel_class": "Economy",
+                            "flight_number": "QR 1408"
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Hamad International Airport",
+                                "id": "DOH",
+                                "time": "2026-11-08 02:00"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-08 06:25"
+                            },
+                            "duration": 445,
+                            "airplane": "Airbus A380",
+                            "airline": "Qatar Airways",
+                            "travel_class": "Economy",
+                            "flight_number": "QR 11",
+                            "ticket_also_sold_by": [
+                                "British Airways"
+                            ],
+                            "overnight": true
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 475,
+                            "name": "Hamad International Airport",
+                            "id": "DOH"
+                        }
+                    ],
+                    "total_duration": 1330,
+                    "carbon_emissions": {
+                        "this_flight": 817000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 120
+                    },
+                    "price": 480,
+                    "type": "One way"
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 12:30"
+                            },
+                            "arrival_airport": {
+                                "name": "Jomo Kenyatta International Airport",
+                                "id": "NBO",
+                                "time": "2026-11-07 19:50"
+                            },
+                            "duration": 320,
+                            "airplane": "Boeing 787",
+                            "airline": "Kenya Airways",
+                            "travel_class": "Economy",
+                            "flight_number": "KQ 533"
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Jomo Kenyatta International Airport",
+                                "id": "NBO",
+                                "time": "2026-11-08 09:10"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-08 15:30"
+                            },
+                            "duration": 560,
+                            "airplane": "Boeing 777",
+                            "airline": "Kenya Airways",
+                            "travel_class": "Economy",
+                            "flight_number": "KQ 100"
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 800,
+                            "name": "Jomo Kenyatta International Airport",
+                            "id": "NBO"
+                        }
+                    ],
+                    "total_duration": 1680,
+                    "carbon_emissions": {
+                        "this_flight": 748000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 102
+                    },
+                    "price": 483,
+                    "type": "One way"
+                },
+                {
+                    "flights": [
+                        {
+                            "departure_airport": {
+                                "name": "Murtala Muhammed International Airport",
+                                "id": "LOS",
+                                "time": "2026-11-07 06:45"
+                            },
+                            "arrival_airport": {
+                                "name": "Casablanca Mohammed V International Airport",
+                                "id": "CMN",
+                                "time": "2026-11-07 10:30"
+                            },
+                            "duration": 285,
+                            "airplane": "Boeing 737MAX 8 Passenger",
+                            "airline": "Royal Air Maroc",
+                            "travel_class": "Economy",
+                            "flight_number": "AT 554"
+                        },
+                        {
+                            "departure_airport": {
+                                "name": "Casablanca Mohammed V International Airport",
+                                "id": "CMN",
+                                "time": "2026-11-07 13:35"
+                            },
+                            "arrival_airport": {
+                                "name": "Heathrow Airport",
+                                "id": "LHR",
+                                "time": "2026-11-07 17:00"
+                            },
+                            "duration": 205,
+                            "airplane": "Boeing 737MAX 8 Passenger",
+                            "airline": "Royal Air Maroc",
+                            "travel_class": "Economy",
+                            "flight_number": "AT 806"
+                        }
+                    ],
+                    "layovers": [
+                        {
+                            "duration": 185,
+                            "name": "Casablanca Mohammed V International Airport",
+                            "id": "CMN"
+                        }
+                    ],
+                    "total_duration": 675,
+                    "carbon_emissions": {
+                        "this_flight": 410000,
+                        "typical_for_this_route": 371000,
+                        "difference_percent": 11
+                    },
+                    "price": 577,
+                    "type": "One way"
+                }
+            ],
+            "price_insights": {
+                "lowest_price": 480,
+                "price_level": "high",
+                "typical_price_range": [
+                    380,
+                    445
+                ]
+            }
+        }
     }
 ]
